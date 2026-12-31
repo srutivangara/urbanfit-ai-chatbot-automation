@@ -71,25 +71,25 @@ The spreadsheet records:
 ## Screenshots
 
 ### Website Homepage
-![UrbanFit Website](screenshots/website-homepage.png)
+![UrbanFit Website](screenshots/website-homepage.png.png)
 
 ### Chatbot Interface
-![Chatbot Interface](screenshots/chatbot-interface.png)
+![Chatbot Interface](screenshots/chatbot-interface.png.png)
 
 ### Free-Trial Enquiry Workflow
-![Free Trial Workflow 1](screenshots/free-trial-workflow-1.png)
-![Free Trial Workflow 2](screenshots/free-trial-workflow-2.png)
-![Free Trial Workflow 3](screenshots/free-trial-workflow-3.png)
-![Free Trial Workflow 4](screenshots/free-trial-workflow-4.png)
+![Free Trial Workflow 1](screenshots/free-trial-workflow-1.png.png)
+![Free Trial Workflow 2](screenshots/free-trial-workflow-2.png.png)
+![Free Trial Workflow 3](screenshots/free-trial-workflow-3.png.png)
+![Free Trial Workflow 4](screenshots/free-trial-workflow-4.png.png)
 
 ### Google Sheets Automation
 **Before enquiry:**
 
-![Google Sheets Before](screenshots/google-sheets-before.png)
+![Google Sheets Before](screenshots/google-sheets-before.png.png)
 
 **After enquiry:**
 
-![Google Sheets After](screenshots/google-sheets-after.png)
+![Google Sheets After](screenshots/google-sheets-after.png.png)
 
 ## Live Demo
 
