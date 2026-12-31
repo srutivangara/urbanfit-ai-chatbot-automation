@@ -70,13 +70,26 @@ The spreadsheet records:
 
 ## Screenshots
 
-Add screenshots of your project here:
+### Website Homepage
+![UrbanFit Website](screenshots/website-homepage.png)
 
-- Website homepage
-- Chatbot interface
-- Membership information conversation
-- Free-trial enquiry conversation
-- Google Sheets enquiry records
+### Chatbot Interface
+![Chatbot Interface](screenshots/chatbot-interface.png)
+
+### Free-Trial Enquiry Workflow
+![Free Trial Workflow 1](screenshots/free-trial-workflow-1.png)
+![Free Trial Workflow 2](screenshots/free-trial-workflow-2.png)
+![Free Trial Workflow 3](screenshots/free-trial-workflow-3.png)
+![Free Trial Workflow 4](screenshots/free-trial-workflow-4.png)
+
+### Google Sheets Automation
+**Before enquiry:**
+
+![Google Sheets Before](screenshots/google-sheets-before.png)
+
+**After enquiry:**
+
+![Google Sheets After](screenshots/google-sheets-after.png)
 
 ## Live Demo
 
